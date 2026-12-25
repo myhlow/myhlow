@@ -13,6 +13,7 @@ Single-file, browser-based, no sign-up, and they work on phones. The full list i
 | [Bloch Sphere Simulator](https://myhlow.github.io/bloch-sphere-simulator/) | Rotate a qubit on a 3D Bloch sphere | [Read](https://malcolmlow.com/2026/10/30/bloch-sphere-y-gate-phase-s-t-rotations/) |
 | [Deutsch-Jozsa Simulator](https://myhlow.github.io/deutsch-jozsa-simulator/) | Constant vs balanced oracle game, 1 to 4 qubits | [Read](https://malcolmlow.com/2026/12/13/deutsch-jozsa-simulator-constant-balanced-oracle-game/) |
 | [CHSH Game Simulator](https://myhlow.github.io/chsh-game-simulator/) | Beat the 75% classical limit with entanglement | [Read](https://malcolmlow.com/2025/10/20/exploring-quantum-entanglement-chsh-game-simulator/) |
+| [Knight's Tour Puzzle and Solver](https://myhlow.github.io/knights-tour/) | Play the tour, watch Warnsdorff's rule, race backtracking | [Read](https://malcolmlow.com/2026/05/15/knights-tour-codex-cli/) |
 | [Reversible Logic Playground](https://myhlow.github.io/reversible-logic-playground/) | Toffoli and Fredkin gates, run circuits backwards | [Read](https://malcolmlow.com/2025/12/24/reversible-computation-in-quantum-computing/) |
 
 #### 📱 Pocket Data Science
